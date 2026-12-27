@@ -1,18 +1,18 @@
-@font-face{font-family:"Oqtrivo";font-weight:900;font-style:normal;font-display:swap;src:url("Oqtrivo-Black.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:900;font-style:italic;font-display:swap;src:url("Oqtrivo-BlackItalic.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:700;font-style:normal;font-display:swap;src:url("Oqtrivo-Bold.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:700;font-style:italic;font-display:swap;src:url("Oqtrivo-BoldItalic.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:800;font-style:normal;font-display:swap;src:url("Oqtrivo-ExtraBold.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:800;font-style:italic;font-display:swap;src:url("Oqtrivo-ExtraBoldItalic.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:200;font-style:normal;font-display:swap;src:url("Oqtrivo-ExtraLight.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:200;font-style:italic;font-display:swap;src:url("Oqtrivo-ExtraLightItalic.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:400;font-style:italic;font-display:swap;src:url("Oqtrivo-Italic.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:300;font-style:normal;font-display:swap;src:url("Oqtrivo-Light.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:300;font-style:italic;font-display:swap;src:url("Oqtrivo-LightItalic.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:500;font-style:normal;font-display:swap;src:url("Oqtrivo-Medium.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:500;font-style:italic;font-display:swap;src:url("Oqtrivo-MediumItalic.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:400;font-style:normal;font-display:swap;src:url("Oqtrivo-Regular.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:600;font-style:normal;font-display:swap;src:url("Oqtrivo-SemiBold.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:600;font-style:italic;font-display:swap;src:url("Oqtrivo-SemiBoldItalic.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:100;font-style:normal;font-display:swap;src:url("Oqtrivo-Thin.woff2") format("woff2")}
-@font-face{font-family:"Oqtrivo";font-weight:100;font-style:italic;font-display:swap;src:url("Oqtrivo-ThinItalic.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:900;font-style:normal;font-display:swap;src:url("QuadraVinci-Black.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:900;font-style:italic;font-display:swap;src:url("QuadraVinci-BlackItalic.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:700;font-style:normal;font-display:swap;src:url("QuadraVinci-Bold.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:700;font-style:italic;font-display:swap;src:url("QuadraVinci-BoldItalic.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:800;font-style:normal;font-display:swap;src:url("QuadraVinci-ExtraBold.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:800;font-style:italic;font-display:swap;src:url("QuadraVinci-ExtraBoldItalic.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:200;font-style:normal;font-display:swap;src:url("QuadraVinci-ExtraLight.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:200;font-style:italic;font-display:swap;src:url("QuadraVinci-ExtraLightItalic.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:400;font-style:italic;font-display:swap;src:url("QuadraVinci-Italic.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:300;font-style:normal;font-display:swap;src:url("QuadraVinci-Light.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:300;font-style:italic;font-display:swap;src:url("QuadraVinci-LightItalic.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:500;font-style:normal;font-display:swap;src:url("QuadraVinci-Medium.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:500;font-style:italic;font-display:swap;src:url("QuadraVinci-MediumItalic.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:400;font-style:normal;font-display:swap;src:url("QuadraVinci-Regular.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:600;font-style:normal;font-display:swap;src:url("QuadraVinci-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:600;font-style:italic;font-display:swap;src:url("QuadraVinci-SemiBoldItalic.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:100;font-style:normal;font-display:swap;src:url("QuadraVinci-Thin.woff2") format("woff2")}
+@font-face{font-family:"Quadra Vinci";font-weight:100;font-style:italic;font-display:swap;src:url("QuadraVinci-ThinItalic.woff2") format("woff2")}

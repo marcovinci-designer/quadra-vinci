@@ -1,11 +1,11 @@
-# Oqtrivo quality review
+# Quadra Vinci quality review
 
-Static version 1.000 · 18 styles · 27 December 2026
+Static version 1.001 · 18 styles · 27 December 2026
 
 | Google Fonts profile | PASS | WARN | INFO | SKIP | FAIL | ERROR | FATAL |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | FontBakery 1.1.0 | 1912 | 81 | 109 | 1857 | 0 | 0 | 0 |
-| Fontspector 1.9.3 | 1751 | 147 | 208 | 1050 | 0 | 0 | 0 |
+| Fontspector 1.9.3 | 1754 | 148 | 208 | 1046 | 0 | 0 | 0 |
 
 Counts represent individual check results. Both runs used --skip-network on the entire static family. Inapplicable and network-dependent checks are recorded as skipped, including checks dependent on downstream metadata. Upstream acceptance and trademark availability are separate matters.
 
@@ -16,6 +16,7 @@ Counts represent individual check results. Both runs used --skip-network on the 
 - googlefonts/glyphsets/shape_languages
 - googlefonts/metadata/unreachable_subsetting
 - googlefonts/vendor_id
+- name/family_and_style_max_length
 - outline_jaggy_segments
 - outline_semi_vertical
 - overlapping_path_segments

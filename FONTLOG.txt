@@ -1,6 +1,9 @@
-FONTLOG for Oqtrivo
+FONTLOG for Quadra Vinci
 Designed by Marco Vinci
 https://marcovinci.net
+
+2026-12-27 • 1.001
+Cleaned dotless i and accented forms in heavy styles. Restored the dot on i with ogonek.
 
 2026-12-27  Version 1.000
 - First candidate release under the SIL Open Font License 1.1.

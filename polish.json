@@ -1,51 +1,51 @@
 {
-  "Oqtrivo-Black": [
+  "QuadraVinci-Black": [
     "f_f_i",
     "f_i",
     "hbar",
     "t_i",
     "uni1E9E"
   ],
-  "Oqtrivo-BlackItalic": [
+  "QuadraVinci-BlackItalic": [
     "f_f_i",
     "f_i",
     "hbar"
   ],
-  "Oqtrivo-Bold": [
+  "QuadraVinci-Bold": [
     "f_f_i",
     "f_i",
     "r_i",
     "t_i",
     "yen"
   ],
-  "Oqtrivo-BoldItalic": [
+  "QuadraVinci-BoldItalic": [
     "f_i",
     "r_i",
     "t_i"
   ],
-  "Oqtrivo-ExtraBold": [
+  "QuadraVinci-ExtraBold": [
     "dcroat",
     "hbar",
     "r_i",
     "t_i",
     "uni1E9E"
   ],
-  "Oqtrivo-ExtraBoldItalic": [
+  "QuadraVinci-ExtraBoldItalic": [
     "dcroat",
     "hbar",
     "r_i",
     "t_i",
     "uni1E9E"
   ],
-  "Oqtrivo-Italic": [
+  "QuadraVinci-Italic": [
     "f_l"
   ],
-  "Oqtrivo-SemiBold": [
+  "QuadraVinci-SemiBold": [
     "f_f_i",
     "f_i",
     "r_i"
   ],
-  "Oqtrivo-SemiBoldItalic": [
+  "QuadraVinci-SemiBoldItalic": [
     "AE",
     "f_f_i",
     "f_i",
