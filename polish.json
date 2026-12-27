@@ -1,0 +1,54 @@
+{
+  "Oqtrivo-Black": [
+    "f_f_i",
+    "f_i",
+    "hbar",
+    "t_i",
+    "uni1E9E"
+  ],
+  "Oqtrivo-BlackItalic": [
+    "f_f_i",
+    "f_i",
+    "hbar"
+  ],
+  "Oqtrivo-Bold": [
+    "f_f_i",
+    "f_i",
+    "r_i",
+    "t_i",
+    "yen"
+  ],
+  "Oqtrivo-BoldItalic": [
+    "f_i",
+    "r_i",
+    "t_i"
+  ],
+  "Oqtrivo-ExtraBold": [
+    "dcroat",
+    "hbar",
+    "r_i",
+    "t_i",
+    "uni1E9E"
+  ],
+  "Oqtrivo-ExtraBoldItalic": [
+    "dcroat",
+    "hbar",
+    "r_i",
+    "t_i",
+    "uni1E9E"
+  ],
+  "Oqtrivo-Italic": [
+    "f_l"
+  ],
+  "Oqtrivo-SemiBold": [
+    "f_f_i",
+    "f_i",
+    "r_i"
+  ],
+  "Oqtrivo-SemiBoldItalic": [
+    "AE",
+    "f_f_i",
+    "f_i",
+    "r_i"
+  ]
+}
